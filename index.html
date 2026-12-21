@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b16">
+<meta name="description" content="حمّل تطبيق Zoulo للأندرويد من الموقع الرسمي.">
+<title>Zoulo — التطبيق الرسمي</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg:#090b16; --panel:#111528; --muted:#a4abc0;
+  --purple:#9271ff; --blue:#45c7ff; --white:#f8f8ff;
+}
+* {box-sizing:border-box}
+body {
+  margin:0; color:var(--white);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%,#30205d88,transparent 48%),
+    radial-gradient(ellipse at 90% 45%,#123b5b44,transparent 35%),
+    var(--bg);
+  min-height:100vh;
+}
+button,a {font:inherit}
+a {color:inherit;text-decoration:none}
+header {
+  max-width:1120px;margin:auto;padding:25px 24px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.brand {display:flex;align-items:center;gap:12px;font-size:22px;font-weight:800;letter-spacing:.5px}
+.brand img {width:43px;height:43px;border-radius:13px;object-fit:cover}
+.lang {
+  border:1px solid #ffffff25;background:#ffffff0b;color:white;
+  border-radius:30px;padding:9px 17px;cursor:pointer;
+}
+main {max-width:1050px;margin:auto;padding:55px 22px 75px;text-align:center}
+.eyebrow {
+  display:inline-flex;gap:8px;align-items:center;
+  color:#c8baff;background:#9271ff18;border:1px solid #9271ff55;
+  border-radius:30px;padding:8px 15px;font-size:13px;
+}
+.dot {width:7px;height:7px;border-radius:50%;background:#a88dff;box-shadow:0 0 12px #a88dff}
+.hero-icon {
+  width:132px;height:132px;object-fit:cover;border-radius:34px;
+  margin:30px auto 22px;display:block;
+  box-shadow:0 0 0 1px #ffffff22,0 20px 70px #7654ff55;
+}
+h1 {font-size:clamp(42px,8vw,76px);margin:0;font-weight:850;letter-spacing:-2px}
+h1 span {
+  background:linear-gradient(100deg,#b9a6ff,#58d2ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.subtitle {color:var(--muted);font-size:18px;line-height:1.9;max-width:610px;margin:17px auto 28px}
+.download {
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  padding:17px 34px;border-radius:17px;color:#090b16;font-weight:850;
+  background:linear-gradient(110deg,#b9a6ff,#68d9ff);
+  box-shadow:0 12px 45px #795dff45;transition:.2s;
+}
+.download:hover {transform:translateY(-3px);box-shadow:0 17px 55px #795dff70}
+.download svg {width:22px;height:22px}
+.note {font-size:13px;color:#929ab2;margin-top:15px}
+.stats {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:13px;
+  max-width:680px;margin:48px auto 0;
+}
+.stat {padding:19px 10px;background:#ffffff08;border:1px solid #ffffff13;border-radius:17px}
+.stat strong {display:block;font-size:19px;margin-bottom:6px}
+.stat span {font-size:12px;color:var(--muted)}
+.section {margin:85px auto 0;max-width:850px}
+.section h2 {font-size:27px;margin-bottom:12px}
+.section>p {color:var(--muted);line-height:1.8}
+.steps {display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px;text-align:start}
+.step {background:var(--panel);border:1px solid #ffffff12;border-radius:18px;padding:22px}
+.step b {color:#a994ff;font-size:14px}
+.step h3 {font-size:16px;margin:12px 0 7px}
+.step p {font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+.security {
+  margin:35px auto 0;padding:20px;text-align:start;
+  background:#111b22;border:1px solid #4ccba333;border-radius:16px;
+  overflow-wrap:anywhere;
+}
+.security strong {color:#8ce8c6}
+.hash {font:11px/1.8 ui-monospace,monospace;color:#b9c6ca;display:block;margin-top:10px}
+footer {border-top:1px solid #ffffff12;text-align:center;padding:28px 15px;color:#818aa4;font-size:12px}
+[dir="ltr"] .steps,[dir="ltr"] .security {text-align:left}
+@media(max-width:650px) {
+  main {padding-top:35px}
+  .stats {gap:8px}
+  .stat {padding:15px 5px}
+  .steps {grid-template-columns:1fr}
+  .section {margin-top:65px}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#">
+    <img src="assets/zoulo-icon.webp" alt="Zoulo">
+    <span>Zoulo</span>
+  </a>
+  <button class="lang" id="language" type="button">English</button>
+</header>
+
+<main>
+  <div class="eyebrow"><i class="dot"></i><span data-ar="الإصدار الرسمي للأندرويد" data-en="Official Android release">الإصدار الرسمي للأندرويد</span></div>
+  <img class="hero-icon" src="assets/zoulo-icon.webp" alt="أيقونة تطبيق Zoulo">
+  <h1>Zoulo <span>App</span></h1>
+  <p class="subtitle"
+     data-ar="تجربة Zoulo أصبحت أقرب إليك. حمّل التطبيق وابدأ رحلتك من هاتفك الأندرويد."
+     data-en="Your Zoulo experience is now closer. Get the app and start exploring on Android.">
+     تجربة Zoulo أصبحت أقرب إليك. حمّل التطبيق وابدأ رحلتك من هاتفك الأندرويد.
+  </p>
+
+  <a class="download" href="https://github.com/sudaniman0249/zoulo-android-downloads/releases/latest/download/zoulo-android.apk">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <path d="m7 10 5 5 5-5M12 15V3"/>
+    </svg>
+    <span data-ar="تحميل تطبيق Zoulo" data-en="Download Zoulo APK">تحميل تطبيق Zoulo</span>
+  </a>
+  <div class="note" data-ar="لأجهزة Android • ملف تثبيت APK" data-en="For Android devices • APK installer">لأجهزة Android • ملف تثبيت APK</div>
+
+  <div class="stats">
+    <div class="stat"><strong>1.0.0</strong><span data-ar="الإصدار" data-en="Version">الإصدار</span></div>
+    <div class="stat"><strong>9</strong><span data-ar="رقم البناء" data-en="Build number">رقم البناء</span></div>
+    <div class="stat"><strong>84 MB</strong><span data-ar="حجم الملف" data-en="File size">حجم الملف</span></div>
+  </div>
+
+  <section class="section">
+    <h2 data-ar="ابدأ في ثلاث خطوات" data-en="Get started in three steps">ابدأ في ثلاث خطوات</h2>
+    <p data-ar="تثبيت التطبيق على هاتفك سهل وسريع." data-en="Installing the app on your phone is simple.">تثبيت التطبيق على هاتفك سهل وسريع.</p>
+    <div class="steps">
+      <article class="step">
+        <b>01</b>
+        <h3 data-ar="حمّل التطبيق" data-en="Download">حمّل التطبيق</h3>
+        <p data-ar="اضغط على زر التحميل وانتظر اكتمال تنزيل ملف APK." data-en="Tap download and wait for the APK file to finish downloading.">اضغط على زر التحميل وانتظر اكتمال تنزيل ملف APK.</p>
+      </article>
+      <article class="step">
+        <b>02</b>
+        <h3 data-ar="افتح الملف" data-en="Open the file">افتح الملف</h3>
+        <p data-ar="افتح الملف من التنزيلات. قد يطلب Android السماح بالتثبيت من هذا المصدر." data-en="Open it from Downloads. Android may ask you to allow installs from this source.">افتح الملف من التنزيلات. قد يطلب Android السماح بالتثبيت من هذا المصدر.</p>
+      </article>
+      <article class="step">
+        <b>03</b>
+        <h3 data-ar="ثبّت واستمتع" data-en="Install and enjoy">ثبّت واستمتع</h3>
+        <p data-ar="اتبع تعليمات الهاتف لإكمال التثبيت ثم افتح Zoulo." data-en="Follow your phone's instructions, finish installation, and open Zoulo.">اتبع تعليمات الهاتف لإكمال التثبيت ثم افتح Zoulo.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="security">
+    <strong data-ar="التحقق من سلامة الملف" data-en="File integrity">التحقق من سلامة الملف</strong>
+    <div style="color:#aab5ba;font-size:12px;margin-top:7px"
+         data-ar="بصمة SHA-256 للنسخة الرسمية:"
+         data-en="SHA-256 checksum of the official build:">بصمة SHA-256 للنسخة الرسمية:</div>
+    <code class="hash">c5af55912f0374f28d9db114fefaa9058015699b16f1558cd4c7f73ff23fc462</code>
+  </div>
+</main>
+
+<footer>
+  © <span id="year"></span> Zoulo. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span>
+</footer>
+<script>
+const button=document.getElementById('language');
+let lang='ar';
+button.addEventListener('click',()=>{
+  lang=lang==='ar'?'en':'ar';
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-ar]').forEach(el=>{
+    el.textContent=el.dataset[lang];
+  });
+  button.textContent=lang==='ar'?'English':'العربية';
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
